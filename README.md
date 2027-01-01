@@ -1,6 +1,6 @@
 # SMGH — Sistema de Mapeamento e Gestão de Hidrômetros
 
-O SMGH é uma proposta de solução digital para mapear, localizar e gerenciar hidrômetros instalados nas localidades atendidas pelo SISAR (Sistema Integrado de Saneamento Rural).
+O SMGH é uma proposta de solução digital para mapear, localizar e gerenciar hidrômetros das localidades atendidas pelo SISAR (Sistema Integrado de Saneamento Rural).
 
 O objetivo inicial é apoiar as atividades de campo, permitindo que funcionários autorizados localizem equipamentos, consultem informações cadastrais e registrem atualizações e serviços, reduzindo a dependência do conhecimento individual sobre cada localidade.
 
@@ -16,8 +16,8 @@ O objetivo inicial é apoiar as atividades de campo, permitindo que funcionário
 
 ## Próximo passo
 
-Obter um exemplo de relatório gerencial do sistema utilizado pelo SISAR e analisar sua estrutura. O relatório será usado para identificar os campos disponíveis e avaliar como iniciar a base cadastral do SMGH.
+Após confirmar as autorizações, obter um exemplo anonimizado do relatório gerencial do sistema utilizado pelo SISAR e analisar sua estrutura. Verificar também se os dados podem ser exportados em PDF, CSV ou Excel. O relatório será usado para identificar os campos disponíveis e avaliar como iniciar a base cadastral do SMGH.
 
 ## Cuidados com os dados
 
-Relatórios reais podem conter dados pessoais e informações operacionais. Não devem ser enviados ao repositório. Para estudos e testes, utilizar dados fictícios ou amostras devidamente anonimizadas, respeitando as autorizações institucionais e a legislação aplicável.
+Relatórios reais podem conter dados pessoais e informações operacionais. Não devem ser enviados ao repositório. Para estudos e testes, utilizar dados fictícios ou amostras devidamente anonimizadas, respeitando as autorizações institucionais e a legislação aplicável. Fotografias e demais anexos reais também não devem ser publicados no repositório.
