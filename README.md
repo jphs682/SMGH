@@ -12,6 +12,7 @@ O objetivo inicial é apoiar as atividades de campo, permitindo que funcionário
 - [Levantamento de requisitos](docs/levantamento-de-requisitos.md) — necessidades identificadas e pontos a validar.
 - [Arquitetura preliminar](docs/arquitetura.md) — componentes e princípios que serão estudados.
 - [Modelo de dados preliminar](docs/modelo-de-dados.md) — entidades e relacionamentos a investigar.
+- [Modelo de ameaças preliminar](docs/modelo-de-ameacas.md) — ativos, ameaças, riscos, proteções propostas, testes e decisões em aberto.
 - [Roadmap](planejamento/roadmap.md) — etapas previstas para o projeto.
 
 ## Próximo passo
