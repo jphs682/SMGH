@@ -10,13 +10,13 @@ Parte do conhecimento necessário para executar essas tarefas pode estar concent
 
 ## 2. Problema
 
-As informações cadastrais existentes não necessariamente permitem localizar fisicamente cada hidrômetro com facilidade. Além disso, os registros podem estar desatualizados e nem sempre existe uma localização geográfica precisa associada ao equipamento.
+As informações cadastrais existentes não necessariamente permitem localizar fisicamente cada hidrômetro com facilidade. Além disso, os registros podem estar desatualizados e nem sempre existe uma localização geográfica precisa associada ao ponto de instalação.
 
-O projeto pretende reduzir essas dificuldades organizando as informações e registrando a localização dos hidrômetros em uma base consultável.
+O projeto pretende reduzir essas dificuldades organizando as informações e registrando a localização dos pontos de instalação em uma base consultável.
 
 ## 3. Proposta
 
-Desenvolver uma aplicação com mapa geográfico interativo. Cada hidrômetro terá um cadastro associado às informações disponíveis e, quando confirmado em campo, às suas coordenadas geográficas.
+Desenvolver uma aplicação com mapa geográfico interativo. Cada ligação poderá ter um ponto de instalação georreferenciado, cuja localização deverá ser confirmada em campo. O hidrômetro instalado será relacionado à ligação, permitindo preservar a localização de referência quando o equipamento for substituído.
 
 Um funcionário autorizado poderá consultar os equipamentos de uma localidade, selecionar um ponto no mapa e visualizar os dados disponíveis. Durante uma visita, também poderá confirmar ou corrigir informações, registrar a localização e documentar atividades realizadas.
 
@@ -26,45 +26,53 @@ O conhecimento operacional passará a ser registrado de forma organizada, facili
 
 O SISAR dispõe de um sistema administrativo que mantém informações sobre associados e hidrômetros. Foi identificado que é possível solicitar um relatório gerencial com esses dados.
 
-Esse relatório costuma ser disponibilizado em PDF, formato que será utilizado como ponto de partida para a análise. Embora possa conter informações desatualizadas, poderá ajudar a identificar os campos existentes e estruturar a primeira carga cadastral.
+O formato disponível ainda precisa ser confirmado. O relatório poderá ser disponibilizado em PDF, e deverá ser verificado se também existe exportação em CSV ou Excel. Embora os dados possam conter informações desatualizadas, poderão ajudar a identificar os campos existentes e estruturar a primeira carga cadastral.
 
-A importação automatizada ainda não está definida. Primeiro será necessário analisar um exemplo do relatório, verificar sua organização e avaliar a qualidade dos dados.
+A importação automatizada ainda não está definida. Primeiro será necessário analisar, mediante autorização, um exemplo anonimizado do relatório, verificar sua organização e avaliar a qualidade dos dados.
 
 ## 5. Funcionalidades propostas
 
 ### 5.1. Cadastro e importação
 - Analisar e importar dados de relatórios gerenciais.
 - Cadastrar hidrômetros e relacioná-los aos respectivos associados e ligações.
-- Identificar registros duplicados, ausentes ou inconsistentes.
+- Identificar registros duplicados, ausentes ou inconsistentes, submetendo possíveis duplicidades à conferência.
 - Preservar a origem e a data de atualização das informações.
 
 ### 5.2. Mapeamento geográfico
-- Registrar coordenadas GPS dos hidrômetros.
-- Visualizar os equipamentos em mapa interativo.
+- Registrar coordenadas GPS do ponto de instalação vinculado à ligação.
+- Manter a localização de referência da ligação quando houver substituição do hidrômetro.
+- Visualizar pontos de instalação e equipamentos em mapa interativo.
 - Filtrar equipamentos por localidade e situação.
 - Consultar os dados do equipamento a partir do mapa.
 
 ### 5.3. Atualização em campo
 - Confirmar se o hidrômetro encontrado corresponde ao cadastro.
-- Atualizar a localização geográfica.
+- Confirmar ou corrigir a localização do ponto de instalação.
 - Corrigir informações mediante permissão.
 - Registrar fotografias e observações, quando necessário.
 - Identificar divergências entre o cadastro e a situação encontrada.
 
-### 5.4. Histórico de atividades
+### 5.4. Histórico de atividades e substituições
 - Registrar manutenções e ocorrências.
 - Identificar o funcionário responsável e a data.
 - Descrever o serviço executado e o problema encontrado.
-- Registrar substituições de hidrômetros sem perder o histórico anterior.
+- Registrar substituições, relacionando o hidrômetro retirado ao instalado e preservando o histórico anterior.
 
-### 5.5. Operação sem conexão
-Deverá ser estudada a possibilidade de:
+### 5.5. Usuários e permissões
+- Gerenciar usuários, perfis e permissões de acesso.
+- Restringir consultas e alterações às atribuições autorizadas.
+- Manter registro de alterações relevantes.
+
+### 5.6. Operação sem conexão
+Deverá ser estudada a necessidade de:
 - Baixar previamente os dados de uma localidade.
 - Consultar os cadastros sem conexão com a internet.
 - Registrar visitas e alterações offline.
 - Sincronizar os registros quando a conexão retornar.
 
-### 5.6. Possíveis evoluções
+A decisão sobre a necessidade de operação offline deverá ocorrer durante a modelagem e validação dos requisitos. Sua eventual implementação permanece prevista para a Etapa 5 do roadmap.
+
+### 5.7. Possíveis evoluções
 - Identificação por QR Code.
 - Planejamento de rotas de visita.
 - Distribuição de atividades entre funcionários.
@@ -76,10 +84,11 @@ Deverá ser estudada a possibilidade de:
 - **Qualidade cadastral:** alterações devem ter origem, data e responsável identificáveis.
 - **Segurança:** cada usuário deve acessar somente os dados necessários à sua função.
 - **Uso em campo:** a interface deve considerar celulares e condições de conectividade rural.
+- **Privacidade:** relatórios, fotografias e dados pessoais devem ser utilizados somente com finalidade e autorização adequadas.
 - **Evolução gradual:** decisões técnicas devem ser tomadas após o levantamento dos dados e das necessidades reais.
 
 ## 7. Situação atual
 
 O projeto está na fase de concepção e levantamento de requisitos. Não há arquitetura definitiva nem implementação iniciada.
 
-O próximo marco é analisar um exemplo anonimizado do relatório gerencial, identificar seus campos e compreender como os registros representam associados, ligações e hidrômetros.
+O próximo marco é analisar, mediante autorização, um exemplo anonimizado do relatório gerencial, identificar seus campos e compreender como os registros representam associados, ligações e hidrômetros, além de levantar as rotinas de campo.

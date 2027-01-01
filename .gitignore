@@ -1,0 +1,19 @@
+# Documentos e relatórios que podem conter dados pessoais ou operacionais
+*.pdf
+*.PDF
+
+# Planilhas
+*.xls
+*.XLS
+*.xlsx
+*.XLSX
+*.xlsm
+*.XLSM
+*.ods
+*.ODS
+*.xlsb
+*.XLSB
+
+# Arquivos de dados tabulares
+*.csv
+*.CSV
