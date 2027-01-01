@@ -1,19 +1,56 @@
 # Documentos e relatórios que podem conter dados pessoais ou operacionais
-*.pdf
-*.PDF
+*.[pP][dD][fF]
 
 # Planilhas
-*.xls
-*.XLS
-*.xlsx
-*.XLSX
-*.xlsm
-*.XLSM
-*.ods
-*.ODS
-*.xlsb
-*.XLSB
+*.[xX][lL][sS]
+*.[xX][lL][sS][xX]
+*.[xX][lL][sS][mM]
+*.[xX][lL][sS][bB]
+*.[oO][dD][sS]
+*.[cC][sS][vV]
+*.[tT][sS][vV]
 
-# Arquivos de dados tabulares
-*.csv
-*.CSV
+# Documentos do Microsoft Word
+*.[dD][oO][cC]
+*.[dD][oO][cC][xX]
+*.[dD][oO][cC][mM]
+*.[dD][oO][tT]
+*.[dD][oO][tT][xX]
+*.[dD][oO][tT][mM]
+
+# Imagens
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
+*.[pP][nN][gG]
+*.[gG][iI][fF]
+*.[wW][eE][bB][pP]
+*.[bB][mM][pP]
+*.[tT][iI][fF]
+*.[tT][iI][fF][fF]
+*.[sS][vV][gG]
+*.[hH][eE][iI][cC]
+*.[hH][eE][iI][fF]
+*.[aA][vV][iI][fF]
+*.[rR][aA][wW]
+*.[cC][rR][2]
+
+# Arquivos compactados e imagens de disco
+*.[zZ][iI][pP]
+*.[rR][aA][rR]
+*.[7][zZ]
+*.[tT][aA][rR]
+*.[gG][zZ]
+*.[bB][zZ][2]
+*.[xX][zZ]
+*.[zZ][sS][tT]
+*.[tT][gG][zZ]
+*.[tT][bB][zZ]
+*.[tT][xX][zZ]
+*.[cC][aA][bB]
+*.[iI][sS][oO]
+
+# Arquivos TAR com compactação adicional
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
