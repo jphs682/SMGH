@@ -13,6 +13,7 @@ O objetivo inicial é apoiar as atividades de campo, permitindo que funcionário
 - [Arquitetura preliminar](docs/arquitetura.md) — componentes e princípios que serão estudados.
 - [Modelo de dados preliminar](docs/modelo-de-dados.md) — entidades e relacionamentos a investigar.
 - [Modelo de ameaças preliminar](docs/modelo-de-ameacas.md) — ativos, ameaças, riscos, proteções propostas, testes e decisões em aberto.
+- [Mitigação de erros](docs/mitigacao-de-erros.md) — proposta a validar para prevenir, detectar e recuperar erros operacionais.
 - [Roadmap](planejamento/roadmap.md) — etapas previstas para o projeto.
 
 ## Próximo passo
